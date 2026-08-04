@@ -1,0 +1,7 @@
+$ git branch -a -vv
+  bug-fix-typo          3f5e84d Fix typo in documentation
+* main                  3f5e84d [origin/main] Fix typo in documentation
+  remotes/origin/HEAD   -> origin/main
+  remotes/origin/main   3f5e84d Fix typo in documentation
+  remotes/upstream/HEAD -> upstream/main
+  remotes/upstream/main ad95b0a Create close_pr.yml
